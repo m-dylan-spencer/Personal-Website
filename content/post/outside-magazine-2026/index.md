@@ -7,6 +7,6 @@ publication: "Outside Magazine"
 summary: "Interviewed by *Outside Magazine* on perception of safety on outdoor trails and environmental risk factors."
 ---
 
-Jackson, K. (2026, March 19). Why we feel so safe in nature and how that can put us at risk. *Outside Magazine*. (Includes interview with M. Dylan Spencer).
+Jackson, K. (2026, March 19). Why we feel so safe in nature and how that can put us at risk. *Outside Magazine*. (Includes interview with Dylan Spencer).
 
 [Read the full article on Outside Magazine](https://www.outsideonline.com/outdoor-adventure/exploration-survival/hiking-trail-safety-crime-risks/)
