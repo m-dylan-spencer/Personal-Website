@@ -7,6 +7,6 @@ publication: "Fox News"
 summary: "Interviewed by *Fox News* regarding tourist behavior, rule violations, and safety risks in National Parks."
 ---
 
-Mekles, J. (2026, March 7). National park death exposes repeated rule violations as tourists take dangerous risks. *Fox News*. (Includes interview with M. Dylan Spencer).
+Mekles, J. (2026, March 7). National park death exposes repeated rule violations as tourists take dangerous risks. *Fox News*. (Includes interview with Dylan Spencer).
 
 [Read the full article on Fox News](https://www.foxnews.com/travel/national-park-death-exposes-repeated-rule-violations-tourists-take-dangerous-risks)
